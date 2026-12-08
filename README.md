@@ -10,7 +10,7 @@ MEng Software Engineering (Co-op) student at **Ontario Tech University** · Osha
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niloykk/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niloykk.connect@gmail.com)
 
-**Open to a 4-month co-op term: January – April 2027 (Winter 2027)**
+**Open to a 4/8-month co-op term: January – April 2027 (Winter 2027)**
 
 </div>
 
